@@ -11,7 +11,7 @@
   <img src="https://files.catbox.moe/pdgn8s.png" alt="Barry" width="450">
 </p>
 
-<p align="center">Sweetart &nbsp;&nbsp;/ &nbsp;&nbsp;Soren</p>
+<p align="center">Soren &nbsp;&nbsp;/ &nbsp;&nbsp;Vladamir</p>
 
 <p align="center">He &nbsp;&nbsp;. &nbsp;&nbsp;Him &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Strictly]</p>
 
@@ -20,7 +20,7 @@
 &nbsp;
 
 <p align="center">Main interests:</p>
-<p align="center">May Madness 2012, Hackers & myths, Analog horror</p>
+<p align="center">Blood Debt, Hackers & myths, Analog horror</p>
 <p align="center">Asym games(Forsaken, Die of Death, Alter Ego, etc.), Evade</p>
 <p align="center">Dummies vs Noobs, The Battle Bricks</p>
 <p align="center">Guts and Blackpowder, Our Execution, and more...</p>
@@ -33,7 +33,7 @@
 
 &nbsp;
 
-<p align="center">Extrovert, interaction is encourage. I love cuddling with people, so don't be shy to sit with me!</p>
+<p align="center">Ambivert, interaction is encourage. I love cuddling with people, so don't be shy to sit with me!</p>
 <p align="center">Very clingy + tend to have heavy mood swings, so just interact with caution sometimes.</p>
 <p align="center">Adding on, please tell me if I'm upsetting you!! I am horrible with social cues, and tend to read moods wrong...</p>
 
