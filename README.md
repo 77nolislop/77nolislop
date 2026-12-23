@@ -11,7 +11,7 @@
   <img src="https://files.catbox.moe/pdgn8s.png" alt="Barry" width="450">
 </p>
 
-<p align="center">Soren &nbsp;&nbsp;/ &nbsp;&nbsp;Vladimir</p>
+<p align="center">Ivan &nbsp;&nbsp;/ &nbsp;&nbsp;Chimera</p>
 
 <p align="center">He &nbsp;&nbsp;. &nbsp;&nbsp;Him &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Strictly]</p>
 
